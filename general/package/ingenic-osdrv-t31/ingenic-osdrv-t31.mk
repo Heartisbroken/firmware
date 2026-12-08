@@ -41,6 +41,8 @@ define INGENIC_OSDRV_T31_INSTALL_TARGET_CMDS
 
 	$(INSTALL) -m 755 -d $(TARGET_DIR)/usr/lib
 	$(INSTALL) -m 644 -t $(TARGET_DIR)/usr/lib/ $(INGENIC_OSDRV_T31_PKGDIR)/files/lib/*.so
+	$(TARGET_CC) $(TARGET_CFLAGS) -o $(TARGET_DIR)/usr/bin/ispbin $(INGENIC_OSDRV_T31_PKGDIR)/files/ispbin.c
+	$(INSTALL) -D -m 0755 $(INGENIC_OSDRV_T31_PKGDIR)/files/S71ispbin $(TARGET_DIR)/etc/init.d/S71ispbin
 endef
 else
 define INGENIC_OSDRV_T31_INSTALL_TARGET_CMDS
@@ -53,6 +55,8 @@ define INGENIC_OSDRV_T31_INSTALL_TARGET_CMDS
 
 	$(INSTALL) -m 755 -d $(TARGET_DIR)/usr/lib
 	$(INSTALL) -m 644 -t $(TARGET_DIR)/usr/lib/ $(INGENIC_OSDRV_T31_PKGDIR)/files/lib/*.so
+	$(TARGET_CC) $(TARGET_CFLAGS) -o $(TARGET_DIR)/usr/bin/ispbin $(INGENIC_OSDRV_T31_PKGDIR)/files/ispbin.c
+	$(INSTALL) -D -m 0755 $(INGENIC_OSDRV_T31_PKGDIR)/files/S71ispbin $(TARGET_DIR)/etc/init.d/S71ispbin
 endef
 endif
 
