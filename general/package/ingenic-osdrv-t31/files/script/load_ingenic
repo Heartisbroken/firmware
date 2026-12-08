@@ -79,6 +79,7 @@ else
 	fi
 fi
 
+SENSOR=mis4001
 sync_sensor_param
 
 case ${SENSOR} in
