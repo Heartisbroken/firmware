@@ -1,0 +1,15 @@
+﻿#!/bin/sh
+
+case "$1" in
+  start)
+    if [ -x /usr/bin/ispbin ] && [ -f /etc/sensor/mis4001-t31.bin ]; then
+        /usr/bin/ispbin /etc/sensor/mis4001-t31.bin
+    fi
+    ;;
+  stop)
+    ;;
+  *)
+    echo "Usage: $0 {start|stop}"
+    exit 1
+    ;;
+esac
