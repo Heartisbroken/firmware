@@ -4,8 +4,8 @@
 #
 ################################################################################
 
-INGENIC_OPENSDK_SITE = $(call github,openipc,openingenic,$(INGENIC_OPENSDK_VERSION))
-INGENIC_OPENSDK_VERSION = HEAD
+INGENIC_OPENSDK_SITE = $(call github,Heartisbroken,openingenic,$(INGENIC_OPENSDK_VERSION))
+INGENIC_OPENSDK_VERSION = 508f11a64f8a6dbfb8aea9ad6fd663546b6c9e45
 
 INGENIC_OPENSDK_LICENSE = GPL-3.0
 INGENIC_OPENSDK_LICENSE_FILES = LICENSE
